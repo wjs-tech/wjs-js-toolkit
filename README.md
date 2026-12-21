@@ -6,7 +6,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES5+-F7DF1E?logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Maintenance](https://img.shields.io/badge/Maintained-2015--2026-blue.svg)](https://github.com/wjs-tech/wjs-js-toolkit)
 
-将11年前端开发积累的常用 JavaScript 工具函数封装笔记进行开源，涵盖类型判断、日期处理、数字金额、字符串操作、表单校验、数组对象、DOM 操作、本地存储、事件处理等 20 个常用场景。
+将11年前端开发积累的常用 JavaScript 工具函数封装笔记进行开源，涵盖类型判断、日期处理、数字金额、字符串操作、表单校验、数组对象、DOM 操作、本地存储、事件处理等 24 个常用场景。
 
 [📖 在线文档 & 函数速查](https://wjs-tech.github.io/wjs-js-toolkit/)
 
@@ -16,7 +16,7 @@
 
 - **零依赖** - 纯原生 JS 实现，无任何第三方依赖
 - **wjs_ 前缀** - 统一命名空间，不污染全局，无命名冲突
-- **按需引入** - 20 个独立模块，可单独引入也可完整引入
+- **按需引入** - 24 个独立模块，可单独引入也可完整引入
 - **完整注释** - 每个函数都有标准 JSDoc 注释，含参数说明和返回值
 - **全浏览器兼容** - 兼容所有主流浏览器，早期版本兼容 IE9+
 - **持续维护** - 从 2015 年持续更新维护至今
@@ -79,6 +79,10 @@ const time = wjs_date_relativeTime(new Date('2024-01-10'));
 | 🌍 浏览器检测 | [browser.js](src/browser.js) | 浏览器类型、设备、系统、API 特性检测 | 100+ |
 | 📈 性能监控 | [performance.js](src/performance.js) | 性能计时、Web Vitals、内存监控、FPS | 120+ |
 | 🛠️ 通用工具 | [common.js](src/common.js) | 事件发射器、状态机、互斥锁、熔断器 | 200+ |
+| 🔁 迭代器 / 生成器 | [iterator.js](src/iterator.js) | 惰性序列处理：映射、过滤、分批、去重、打包 | 20+ |
+| 🎨 颜色转换计算 | [color.js](src/color.js) | hex/rgb/hsl 互转、明暗调整、混合、WCAG 对比度 | 20+ |
+| 🗃️ 内存缓存策略 | [cache.js](src/cache.js) | LRU/LFU/FIFO/TTL、记忆化、请求去重、二级缓存 | 20+ |
+| 🛑 取消信号控制 | [abort.js](src/abort.js) | 信号组合、超时取消、竞态防护、可取消异步任务 | 20+ |
 
 ---
 
@@ -106,7 +110,11 @@ wjs-js-toolkit/
 │   ├── random.js       # 随机生成
 │   ├── browser.js      # 浏览器检测
 │   ├── performance.js  # 性能监控
-│   └── common.js       # 通用工具
+│   ├── common.js       # 通用工具
+│   ├── iterator.js     # 迭代器 / 生成器
+│   ├── color.js        # 颜色转换计算
+│   ├── cache.js        # 内存缓存策略
+│   └── abort.js        # 取消信号控制
 ├── index.html          # 可视化展示页面
 ├── LICENSE             # MIT 开源协议
 └── README.md           # 项目说明
@@ -126,4 +134,4 @@ wjs-js-toolkit/
 
 ## 📄 License
 
-[MIT](LICENSE) © wjs (王金盛) 2015-2026
+[MIT](LICENSE) © wjs 2015-2026

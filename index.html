@@ -324,7 +324,7 @@ body {
   <p>11年持续积累 · JavaScript 常用工具函数库</p>
   <div class="stats">
     <div class="stat-item">
-      <div class="stat-number">20</div>
+      <div class="stat-number">24</div>
       <div class="stat-label">功能分类</div>
     </div>
     <div class="stat-item">
@@ -679,6 +679,42 @@ var categories = [
     file: 'src/common.js',
     count: '200+',
     features: ['eventEmitter', 'stateMachine', 'observable', 'computed', 'mutex', 'semaphore', 'circuitBreaker']
+  },
+  {
+    id: 'iterator',
+    name: '迭代器 / 生成器',
+    icon: '🔁',
+    desc: '基于 Iterator / Generator 协议的惰性序列处理，映射、过滤、分批、去重、打包',
+    file: 'src/iterator.js',
+    count: '20+',
+    features: ['toArray', 'range', 'map', 'filter', 'zip', 'chunk', 'unique', 'asyncToArray']
+  },
+  {
+    id: 'color',
+    name: '颜色转换计算',
+    icon: '🎨',
+    desc: 'hex / rgb / hsl 互转、明暗调整、颜色混合与 WCAG 对比度计算',
+    file: 'src/color.js',
+    count: '20+',
+    features: ['hexToRgb', 'rgbToHsl', 'lighten', 'mix', 'contrastRatio', 'alphaBlend', 'palette']
+  },
+  {
+    id: 'cache',
+    name: '内存缓存策略',
+    icon: '🗃️',
+    desc: 'LRU / LFU / FIFO / TTL 缓存、记忆化、请求去重、二级缓存与 stale-while-revalidate',
+    file: 'src/cache.js',
+    count: '20+',
+    features: ['create', 'lru', 'lfu', 'memoize', 'dedupe', 'twoLevel', 'stats']
+  },
+  {
+    id: 'abort',
+    name: '取消信号控制',
+    icon: '🛑',
+    desc: 'AbortController 信号组合、超时取消、竞态防护与可取消异步任务',
+    file: 'src/abort.js',
+    count: '20+',
+    features: ['timeout', 'any', 'race', 'fetch', 'debounce', 'latest', 'withTimeout']
   }
 ];
 
